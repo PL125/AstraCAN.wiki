@@ -11,19 +11,19 @@
 
 ## Chassis
 ### ABS/TC/ESP ECU (Electronic Control Unit) (HS-CAN)
-### TPMS (Tyre Pressure Monitoring System) (LS-CAN)
+### [TPMS (Tyre Pressure Monitoring System) (LS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/TPMS-(Tyre-Pressure-Monitoring-System)-(LS-CAN))
 ### EHPS (Electrohydraulic Power Steering) (HS-CAN)
 ### Electrical Power Steering (Pin 7?)
 ### CDC (Continuos Damping Control) (HS-CAN)
 
 ## Body
-### PEPS (Open&Start) (LS-CAN)
+### [PEPS (Open&Start) (LS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/PEPS-(Open&Start)-(LS-CAN))
 ### Immobilizer (HS-CAN)
-### Electrohydraulic Hardtop (LS-CAN)
+### [Electrohydraulic Hardtop (LS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/Electrohydraulic-Hardtop-(LS-CAN))
 ### [IPC ECU (Instrument Control Unit) (LS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/IPC-ECU-(Instrument-Control-Unit)-(LS-CAN))
 ### [SDM (Airbag) (LS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/SDM-(Airbag)-(LS-CAN))
-### ECC (Electronic Clinate Control) (MS-CAN)
-### [ECC/SAC (Electronic Clinate Control) (LS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/ECC-SAC-(Electronic-Clinate-Control)-(LS-CAN))
+### [ECC (Electronic Climate Control) (MS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/ECC-(Electronic-Climate-Control)-(MS-CAN))
+### [ECC/SAC (Electronic Climate Control) (LS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/ECC-SAC-(Electronic-Clinate-Control)-(LS-CAN))
 ### AHL/AFL (Headlamp Leveling) (HS-CAN)
 ### [PAS (Park Pilot) (LS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/PAS-(Park-Pilot)-(LS-CAN))
 ### [EHS (Electrical Heater System) (LS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/EHS-(Electrical-Heater-System)-(LS-CAN))
