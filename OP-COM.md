@@ -20,7 +20,7 @@
 ### PEPS (Open&Start) (LS-CAN)
 ### Immobilizer (HS-CAN)
 ### Electrohydraulic Hardtop (LS-CAN)
-### IPC ECU (Instrument Control Unit) (LS-CAN)
+[### IPC ECU (Instrument Control Unit) (LS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/IPC-ECU-(Instrument-Control-Unit)-(LS-CAN))
 ### SDM (Airbag)
 ### ECC (Electronic Clinate Control)
 ### AHL/AFL (Headlamp Leveling)
