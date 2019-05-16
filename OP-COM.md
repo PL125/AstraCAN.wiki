@@ -1,26 +1,26 @@
 ## Vehicle
-### Car Identification
-### Quick Vehicle DTC Information
-### Detailed Vehicle DTC Information
+### Car Identification (HS-CAN)
+### Quick Vehicle DTC Information (HS-CAN)
+### Detailed Vehicle DTC Information (HS-CAN)
 
 ## Engine
-### Z18XER
+### Z18XER (HS-CAN)
 
 ## Transmission
-### AF 17-4
+### AF 17-4 (HS-CAN)
 
 ## Chassis
-### ABS/TC/ESP ECU (Electronic Control Unit)
-### TPMS (Tyre Pressure Monitoring System)
-### EHPS (Electrohydraulic Power Steering)
-### Electrical Power Steering
-### CDC (Continuos Damping Control)
+### ABS/TC/ESP ECU (Electronic Control Unit) (HS-CAN)
+### TPMS (Tyre Pressure Monitoring System) (LS-CAN)
+### EHPS (Electrohydraulic Power Steering) (HS-CAN)
+### Electrical Power Steering (Pin 7?)
+### CDC (Continuos Damping Control) (HS-CAN)
 
 ## Body
-### PEPS (Open&Start)
-### Immobilizer
-### Electrohydraulic Hardtop
-### IPC ECU (Instrument Control Unit)
+### PEPS (Open&Start) (LS-CAN)
+### Immobilizer (HS-CAN)
+### Electrohydraulic Hardtop (LS-CAN)
+### IPC ECU (Instrument Control Unit) (LS-CAN)
 ### SDM (Airbag)
 ### ECC (Electronic Clinate Control)
 ### AHL/AFL (Headlamp Leveling)
