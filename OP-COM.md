@@ -33,7 +33,7 @@
 ### [SLM (Shift Lever Module) (LS-CAN)](https://github.com/suhanovskiy/AstraCAN/wiki/SLM-(Shift-Lever-Module)-(LS-CAN))
 
 ## Infotaiment System
-### EHU (Entertaiment Head Unit)
-### DIS (Info Display TID,BID,GID,CID)
-### UHP (Mobile Phone Portal)
-### DAB (Digital Audio Broadcast)
+### EHU (Entertaiment Head Unit) (MS-CAN)
+### DIS (Info Display TID,BID,GID,CID) (MS-CAN)
+### UHP (Mobile Phone Portal) (MS-CAN)
+### DAB (Digital Audio Broadcast) (MS-CAN)
