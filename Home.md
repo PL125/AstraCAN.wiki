@@ -7,8 +7,10 @@
 
 ### MS-CAN  
 Пины 3 (High) и 11 (Low) OBD-разъёма.  
-Скорость шины 95238 бит в секунду.  
+Скорость шины 95238 бит в секунду (?????? - для User defined в CANHacker).  
 
 ### HS-CAN  
 Пины 6 (High) и 14 (Low) OBD-разъёма.  
 Скорость шины 500000 бит в секунду.  
+
+## [Описание команда OP-COM](https://github.com/suhanovskiy/AstraCAN/wiki/OP-COM)
