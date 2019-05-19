@@ -13,4 +13,4 @@
 Пины 6 (High) и 14 (Low) OBD-разъёма.  
 Скорость шины 500000 бит в секунду.  
 
-## [Описание команда OP-COM](https://github.com/suhanovskiy/AstraCAN/wiki/OP-COM)
+## [Описание команд OP-COM](https://github.com/suhanovskiy/AstraCAN/wiki/OP-COM)
