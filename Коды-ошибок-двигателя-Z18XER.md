@@ -332,32 +332,42 @@ P2176
 -11	Vehicle Speed Sensor Range/Performance  
 -1A	Intake Air Temperature Circuit Range/Performance Problem  
   
-P2182
+P2182  
 -14	Engine Coolant Temperature Sensor Open Or Short Circuit  
 -13	Engine Coolant Temperature Sensor Circuit Low Voltage  
 -17	Engine Coolant Temperature Sensor Circuit Range/Performance  
-P2639
--39	Engine Torque Request Signal Range/Performance
-U0001
--46	CAN-Bus Maximum Configuration List not Programmed
-U0009
--70	CAN-Bus Node no Communication
-U0101
--70	CAN-Bus no Communication with Transmission Control Module
-U0121
--70	CAN-Bus no Communication with ABS/TC
-U0140
--70	CAN-Bus No Communication with CIM (Steering Column Module)
-U0402
--72	Invalid Signal from TCM (Transmission Control Module)
--74	Invalid Signal from TCM (Transmission Control Module)
--7F	Invalid Signal from TCM (Transmission Control Module)
-U0405
--72	Invalid Signal from ACC (Adaptiv Cruise Control)
--74	Invalid Signal from ACC (Adaptiv Cruise Control)
--7F	Invalid Signal from ACC (Adaptiv Cruise Control)
-U0415
--74	Torque Signal Malfunction (CAN)
--7F	Torque Signal Malfunction (CAN)
-U0424
--71	Invalid Signal from ECC (Electronic Climate Control)
+  
+P2639  
+-39	Engine Torque Request Signal Range/Performance  
+  
+U0001  
+-46	CAN-Bus Maximum Configuration List not Programmed  
+  
+U0009  
+-70	CAN-Bus Node no Communication  
+  
+U0101  
+-70	CAN-Bus no Communication with Transmission Control Module  
+  
+U0121  
+-70	CAN-Bus no Communication with ABS/TC  
+  
+U0140  
+-70	CAN-Bus No Communication with CIM (Steering Column Module)  
+  
+U0402  
+-72	Invalid Signal from TCM (Transmission Control Module)  
+-74	Invalid Signal from TCM (Transmission Control Module)  
+-7F	Invalid Signal from TCM (Transmission Control Module)  
+  
+U0405  
+-72	Invalid Signal from ACC (Adaptiv Cruise Control)  
+-74	Invalid Signal from ACC (Adaptiv Cruise Control)  
+-7F	Invalid Signal from ACC (Adaptiv Cruise Control)  
+  
+U0415  
+-74	Torque Signal Malfunction (CAN)  
+-7F	Torque Signal Malfunction (CAN)  
+  
+U0424  
+-71	Invalid Signal from ECC (Electronic Climate Control)  
