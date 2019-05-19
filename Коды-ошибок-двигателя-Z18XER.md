@@ -14,50 +14,62 @@ P0013
 -02	Exhaust Camshaft Phasing Powerstage Circuit Low Voltage  
 -04	Exhaust Camshaft Phasing Powerstage Circuit Open  
   
-P0014
--64	Exhaust Camshaft Phasing Mechanics Malfunction
--61	Exhaust Camshaft Phasing Mechanics Range/Perfomance
--62	Exhaust Camshaft Phasing Mechanics Range/Perfomance
--66	Exhaust Camshaft Phasing Mechanical Reference Position Range/Performance
--67	Exhaust Camshaft Phasing Mechanical Reference Position Range/Performance
-P0030
--08	O2 Sensor Heater Circuit Range/Performance (Bank 1 Sensor 1)
-P0036
--08	O2 Sensor Heater Circuit Range/Performance (Bank 1 Sensor 2)
-P0068
--50	Load/Throttle Position not plausible
--51	Load/Throttle Position not plausible
--52	Load/Throttle Position not plausible
-P0075
--01	Intake Manifold Solenoid Valve 1 Circuit High Voltage
--06	Intake Manifold Solenoid Valve 1 Circuit Low Voltage
-P0100
--01	Mass Or Volume Air Flow Circuit High Input
--06	Mass Or Volume Air Flow Circuit Low Input
-P0110
--13	Intake Air Temperature Sensor Circuit Low Input
--14	Intake Air Temperature Sensor Circuit High Input
-P0115
--13	Engine Coolant Temperature Circuit High Input
--14	Engine Coolant Temperature Circuit Low Input
--17	Engine Coolant Temperature Sensor Circuit Range/Performance
-P0120
--02	Throttle/Pedal Position Sensor/Switch "A" Circuit Low Input
--05	Throttle/Pedal Position Sensor/Switch "A" Circuit High Input
--52	Throttle/Pedal Position Sensor/Switch "A" Circuit Range/Performance Problem
-P0130
--01	O2 Sensor Circuit High Voltage (Bank 1 Sensor 1)
--02	O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)
--04	O2 Sensor Circuit Open (Bank 1 Sensor 1)
--11	O2 Sensor Circuit Range/Performance (Bank 1 Sensor 1)
--18	O2 Sensor Circuit Malfunction (Bank 1 Sensor 1)
-P0134
--28	O2 Sensor Failed
--5E	O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)
-P0135
--01	O2 Sensor Heater Circuit High Voltage (Bank 1 Sensor 1)
--02	O2 Sensor Heater Circuit Low Voltage (Bank 1 Sensor 1)
--04	O2 Sensor Heater Circuit Open (Bank 1 Sensor 1)
+P0014  
+-64	Exhaust Camshaft Phasing Mechanics Malfunction  
+-61	Exhaust Camshaft Phasing Mechanics Range/Perfomance  
+-62	Exhaust Camshaft Phasing Mechanics Range/Perfomance  
+-66	Exhaust Camshaft Phasing Mechanical Reference Position Range/Performance  
+-67	Exhaust Camshaft Phasing Mechanical Reference Position Range/Performance  
+  
+P0030  
+-08	O2 Sensor Heater Circuit Range/Performance (Bank 1 Sensor 1)  
+  
+P0036  
+-08	O2 Sensor Heater Circuit Range/Performance (Bank 1 Sensor 2)  
+  
+P0068  
+-50	Load/Throttle Position not plausible  
+-51	Load/Throttle Position not plausible  
+-52	Load/Throttle Position not plausible  
+  
+P0075  
+-01	Intake Manifold Solenoid Valve 1 Circuit High Voltage  
+-06	Intake Manifold Solenoid Valve 1 Circuit Low Voltage  
+  
+P0100  
+-01	Mass Or Volume Air Flow Circuit High Input  
+-06	Mass Or Volume Air Flow Circuit Low Input  
+  
+P0110  
+-13	Intake Air Temperature Sensor Circuit Low Input  
+-14	Intake Air Temperature Sensor Circuit High Input  
+  
+P0115  
+-13	Engine Coolant Temperature Circuit High Input  
+-14	Engine Coolant Temperature Circuit Low Input  
+-17	Engine Coolant Temperature Sensor Circuit Range/Performance  
+  
+P0120  
+-02	Throttle/Pedal Position Sensor/Switch "A" Circuit Low Input  
+-05	Throttle/Pedal Position Sensor/Switch "A" Circuit High Input  
+-52	Throttle/Pedal Position Sensor/Switch "A" Circuit Range/Performance Problem  
+  
+P0130  
+-01	O2 Sensor Circuit High Voltage (Bank 1 Sensor 1)  
+-02	O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)  
+-04	O2 Sensor Circuit Open (Bank 1 Sensor 1)  
+-11	O2 Sensor Circuit Range/Performance (Bank 1 Sensor 1)  
+-18	O2 Sensor Circuit Malfunction (Bank 1 Sensor 1)  
+  
+P0134  
+-28	O2 Sensor Failed  
+-5E	O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)  
+  
+P0135  
+-01	O2 Sensor Heater Circuit High Voltage (Bank 1 Sensor 1)  
+-02	O2 Sensor Heater Circuit Low Voltage (Bank 1 Sensor 1)  
+-04	O2 Sensor Heater Circuit Open (Bank 1 Sensor 1)  
+  
 P0136
 -01	O2 Sensor Circuit High Voltage (Bank 1 Sensor 2)
 -02	O2 Sensor Circuit Low Voltage (Bank 1 Sensor 2)
