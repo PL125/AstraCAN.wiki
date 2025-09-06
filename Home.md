@@ -1,17 +1,17 @@
-Исходный автомобиль Astra H GTC Z18XER AT.  
-Имеет 3 CAN-шины.  
+The original car its an Opel Astra H GTC Z18XER AT.
+It has 3 CAN buses.
 
-### LS-CAN  
-Пины 1 (High) и 5 (Low) OBD-разъёма  
-Скорость шины 33300 бита в секунду (0EB805 - для User defined в CANHacker).  
+### LS-CAN
+Pins 1 (High) and 5 (Low) of the OBD connector
+The bus speed is 33300 bits per second (33.3 Kbps).
 
-### MS-CAN  
-Пины 3 (High) и 11 (Low) OBD-разъёма.  
-Скорость шины 95238 бит в секунду (?????? - для User defined в CANHacker).  
+### MS-CAN
+Pins 3 (High) and 11 (Low) of the OBD connector.
+The bus speed is 95238 bits per second (95.238 Kbps).
 
-### HS-CAN  
-Пины 6 (High) и 14 (Low) OBD-разъёма.  
-Скорость шины 500000 бит в секунду.  
+### HS-CAN
+Pins 6 (High) and 14 (Low) of the OBD connector.
+The bus speed is 500000 bits per second (500 Kbps).
 
-### [Описание команд OP-COM](https://github.com/suhanovskiy/AstraCAN/wiki/OP-COM)
+### [OP-COM Command Description](https://github.com/PL125/AstraCAN/wiki/OP-COM)
 ### [Коды ошибок](https://github.com/suhanovskiy/AstraCAN/wiki/%D0%9A%D0%BE%D0%B4%D1%8B-%D0%BE%D1%88%D0%B8%D0%B1%D0%BE%D0%BA)
